@@ -816,9 +816,37 @@
     text-align: center;
   }
 
+  .modal-proto {
+    margin: 20px 0;
+    border: 4px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    background: #1c1317;
+    overflow: hidden;
+  }
+
+  .modal-proto-bar {
+    background: var(--ink);
+    color: var(--mint);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--ink);
+  }
+
+  .modal-proto iframe {
+    width: 100%;
+    height: 620px;
+    border: 0;
+    display: block;
+  }
+
   @media (max-width: 640px) {
     .modal-gallery { grid-template-columns: 1fr; }
     .modal-gallery img { height: auto; max-height: 320px; }
+    .modal-proto iframe { height: 540px; }
   }
 
   .modal-close {
@@ -937,7 +965,7 @@
         </div>
 
         <div class="projects-grid">
-          <!-- CASE 01 -->
+          <!-- CASE LOVE LINGERIE -->
           <article class="project-card" data-category="branding" onclick="openModal(
             'LOVE Lingerie',
             'Identidade Visual · Social Media · Embalagem',
@@ -966,7 +994,7 @@
           </article>
 
           <!-- CASE HOT BURGER -->
-          <article class="project-card" data-category="packaging" onclick="openModal(
+          <article class="project-card" data-category="branding" onclick="openModal(
             'Hot Burger',
             'Identidade Visual · Embalagens · Social Media',
             'DESAFIO: Criar uma identidade visual vibrante e apetitosa para hamburgueria fast-food que se destacasse tanto no feed das redes sociais quanto nas embalagens de delivery e balcão.\n\nSOLUÇÃO: Desenvolvi uma tipografia customizada em chamas onde a letra O funciona como ícone modular da marca. A partir desse símbolo, construí um pattern exclusivo aplicado sobre papel kraft nas embalagens (caixa de lanche, suporte de batata e copo), além de peças promocionais de alto contraste com foco em apelo gastronômico.',
@@ -978,7 +1006,7 @@
             ]
           )">
             <div class="project-thumb" style="background:#F3E5D0;">
-              <span class="project-cat">PACKAGING</span>
+              <span class="project-cat">BRANDING</span>
               <img src="logo-hot.png" alt="Logotipo Hot Burger" style="max-width:74%; max-height:78%; object-fit:contain;">
             </div>
             <div class="project-body">
@@ -1047,9 +1075,9 @@
           <!-- CASE SPAA -->
           <article class="project-card" data-category="branding" onclick="openModal(
             'SPAA · Sociedade Protetora dos Animais',
-            'Identidade Visual · Sinalização · Social Media (Extensão Validada)',
-            'DESAFIO: Modernizar a identidade visual da Sociedade Protetora dos Animais Abandonados (SPAA) para ampliar o alcance das campanhas de adoção responsável, profissionalizar a identificação da equipe e tornar o ambiente físico mais acolhedor.\n\nSOLUÇÃO & VALIDAÇÃO: Em projeto extensionista validado junto à instituição, criei um símbolo que integra a pata, o coração e as silhuetas de cão e gato, acompanhado de uma padronagem modular de patinhas aplicada na ambientação das baias, crachás da equipe e peças de adoção para redes sociais.',
-            'Identidade Visual · Ambientação · Papelaria & Social Media · Projeto Extensionista Validado',
+            'Identidade Visual · Sinalização · Social Media',
+            'DESAFIO: Modernizar a identidade visual da Sociedade Protetora dos Animais Abandonados (SPAA) para ampliar o alcance das campanhas de adoção responsável, profissionalizar a identificação da equipe e tornar o ambiente físico mais acolhedor.\n\nSOLUÇÃO & VALIDAÇÃO: Em projeto junto à instituição, criei um símbolo que integra a pata, o coração e as silhuetas de cão e gato, acompanhado de uma padronagem modular de patinhas aplicada na ambientação das baias, crachás da equipe e peças de adoção para redes sociais.',
+            'Identidade Visual · Ambientação · Papelaria & Social Media',
             [
               { src: 'baia-spaa.jpg', caption: 'Ambientação · Padronagem nas Baias' },
               { src: 'cracha-spaa.png', caption: 'Papelaria · Crachá & Cordão Institucional' },
@@ -1057,7 +1085,7 @@
             ]
           )">
             <div class="project-thumb" style="background:#133829;">
-              <span class="project-cat">BRANDING · EXTENSÃO</span>
+              <span class="project-cat">BRANDING</span>
               <img src="logo-spaa.png" alt="Logotipo SPAA" style="max-width:74%; max-height:78%; object-fit:contain; mix-blend-mode:screen;">
             </div>
             <div class="project-body">
@@ -1068,6 +1096,35 @@
               <div class="project-footer">
                 <span>2026 · VALIDADO</span>
                 <span>ABRIR CASE →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE MANAQUE (UX) -->
+          <article class="project-card" data-category="digital" onclick="openModal(
+            'MANAQUE · Porto Seguro Digital',
+            'UI/UX Design · Acessibilidade 60+ · Protótipo Interativo',
+            'DESAFIO: Combater a ansiedade tecnológica (“medo do dedinho”) e a paralisia causada por interfaces abstratas em redes sociais para o público 60+, diagnosticadas em entrevistas de campo com a usuária Nelma (76 anos).\n\nSOLUÇÃO & VALIDAÇÃO: Criei um conceito editorial híbrido (Manchete + Almanaque) com tipografia acessível (mínimo 17px–18pt), navegação textual por extenso, onboarding afetivo com assistentes humanizados (Hebe, Glória Maria, Chacrinha e Diana) e modais de confirmação dupla antes de qualquer publicação. Protótipo funcional testado e validado com a usuária.',
+            'UX Research · UI Design · HTML/CSS/JS Interativo · Acessibilidade',
+            [],
+            'manaque.html'
+          )">
+            <div class="project-thumb" style="background:#2d1e25; color:#f7f2ec;">
+              <span class="project-cat">UI/UX</span>
+              <div>
+                <div style="font-family:Georgia, serif; font-weight:900; font-size:1.85rem; letter-spacing:0.06em; color:#f7f2ec;">MANAQUE</div>
+                <div style="width:44px; height:3px; background:#e8a87c; margin:6px auto;"></div>
+                <div style="font-size:0.75rem; color:#e8a87c;">PORTO SEGURO DIGITAL · 60+</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3>MANAQUE · UX 60+</h3>
+                <p>Design de interface acessível com onboarding afetivo, dupla confirmação e protótipo interativo validado.</p>
+              </div>
+              <div class="project-footer">
+                <span>2026 · VALIDADO</span>
+                <span>TESTAR APP →</span>
               </div>
             </div>
           </article>
@@ -1210,6 +1267,13 @@
         <h3 id="modalTitle" style="font-size:1.7rem; margin-bottom:12px;">Título do Projeto</h3>
         <p id="modalDesc" style="font-size:0.92rem; margin-bottom:18px; white-space:pre-line;">Descrição detalhada do case.</p>
         <div id="modalGallery" class="modal-gallery" style="display:none;"></div>
+        <div id="modalProto" class="modal-proto" style="display:none;">
+          <div class="modal-proto-bar">
+            <span>PROTÓTIPO INTERATIVO · TOQUE NA TELA PARA TESTAR</span>
+            <a id="modalProtoLink" href="#" target="_blank" rel="noopener" style="text-decoration:underline;">ABRIR EM TELA CHEIA ↗</a>
+          </div>
+          <iframe id="modalProtoFrame" title="Protótipo Interativo" loading="lazy"></iframe>
+        </div>
         <div style="background:var(--rose); border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); padding:10px 14px; font-size:0.82rem; font-weight:700; margin-bottom:22px;">
           ESPECIFICAÇÕES: <span id="modalSpecs">Affinity Designer</span>
         </div>
@@ -1248,7 +1312,7 @@
 
   const modal = document.getElementById('caseModal');
 
-  function openModal(title, sub, desc, specs, images = []) {
+  function openModal(title, sub, desc, specs, images = [], protoUrl = '') {
     document.getElementById('modalTitle').textContent = title;
     document.getElementById('modalSub').textContent = sub.toUpperCase();
     document.getElementById('modalDesc').textContent = desc;
@@ -1268,11 +1332,25 @@
       gallery.style.display = 'none';
     }
 
+    const proto = document.getElementById('modalProto');
+    const protoFrame = document.getElementById('modalProtoFrame');
+    const protoLink = document.getElementById('modalProtoLink');
+
+    if (protoUrl) {
+      proto.style.display = 'block';
+      protoFrame.src = protoUrl;
+      protoLink.href = protoUrl;
+    } else {
+      proto.style.display = 'none';
+      protoFrame.src = '';
+    }
+
     modal.classList.add('open');
   }
 
   function closeModal() {
     modal.classList.remove('open');
+    document.getElementById('modalProtoFrame').src = '';
   }
 
   modal.addEventListener('click', (e) => {
